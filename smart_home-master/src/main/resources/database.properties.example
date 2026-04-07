@@ -1,0 +1,5 @@
+db.url=jdbc:mysql://localhost:3306/smart_home?useSSL=false&serverTimezone=UTC
+db.username=ten_database
+db.password=mat_khau
+
+db.pool.size=10
